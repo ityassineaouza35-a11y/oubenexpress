@@ -1,0 +1,149 @@
+[
+  {
+    "name": "desktop",
+    "regions": {
+      "canada": 179,
+      "africa": 282,
+      "asia": 350,
+      "europe": 412
+    },
+    "lang": "fr-CA",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "sections": 15,
+    "brokenImages": [],
+    "hiddenSections": 0,
+    "badAnchors": [],
+    "overflows": [
+      "brand-marquee-track",
+      "brand-marquee-group",
+      "brand-marquee-group",
+      "brand-marquee-item brand-marquee-dell",
+      "",
+      "brand-marquee-item brand-marquee-hp",
+      "",
+      "brand-marquee-item brand-marquee-lenovo",
+      "",
+      "brand-marquee-item brand-marquee-apple"
+    ],
+    "errors": [],
+    "english": {
+      "lang": "en-CA",
+      "title": "Ouben Express Inc. | International Computer Wholesaler & Exporter",
+      "description": "Canadian computer wholesaler and exporter purchasing, selling and distributing computers in bulk, including refurbished and pre-owned business laptops, for markets in Africa, Asia and Europe.",
+      "overflow": false
+    },
+    "mailtoValid": true
+  },
+  {
+    "name": "tablet",
+    "regions": {
+      "canada": 179,
+      "africa": 282,
+      "asia": 350,
+      "europe": 412
+    },
+    "lang": "fr-CA",
+    "width": 768,
+    "scrollWidth": 768,
+    "sections": 15,
+    "brokenImages": [],
+    "hiddenSections": 0,
+    "badAnchors": [],
+    "overflows": [
+      "brand-marquee-track",
+      "brand-marquee-group",
+      "brand-marquee-item brand-marquee-microsoft",
+      "",
+      "brand-marquee-item brand-marquee-acer",
+      "",
+      "brand-marquee-item brand-marquee-asus",
+      "",
+      "brand-marquee-item brand-marquee-samsung",
+      ""
+    ],
+    "errors": [],
+    "english": {
+      "lang": "en-CA",
+      "title": "Ouben Express Inc. | International Computer Wholesaler & Exporter",
+      "description": "Canadian computer wholesaler and exporter purchasing, selling and distributing computers in bulk, including refurbished and pre-owned business laptops, for markets in Africa, Asia and Europe.",
+      "overflow": false
+    },
+    "mailtoValid": true
+  },
+  {
+    "name": "mobile",
+    "regions": {
+      "canada": 179,
+      "africa": 282,
+      "asia": 350,
+      "europe": 412
+    },
+    "lang": "fr-CA",
+    "width": 390,
+    "scrollWidth": 390,
+    "sections": 15,
+    "brokenImages": [],
+    "hiddenSections": 0,
+    "badAnchors": [],
+    "overflows": [
+      "brand-marquee-track",
+      "brand-marquee-group",
+      "brand-marquee-item brand-marquee-intel",
+      "",
+      "brand-marquee-item brand-marquee-microsoft",
+      "",
+      "brand-marquee-item brand-marquee-acer",
+      "",
+      "brand-marquee-item brand-marquee-asus",
+      ""
+    ],
+    "errors": [],
+    "english": {
+      "lang": "en-CA",
+      "title": "Ouben Express Inc. | International Computer Wholesaler & Exporter",
+      "description": "Canadian computer wholesaler and exporter purchasing, selling and distributing computers in bulk, including refurbished and pre-owned business laptops, for markets in Africa, Asia and Europe.",
+      "overflow": false
+    },
+    "mailtoValid": true
+  },
+  {
+    "name": "small-mobile",
+    "regions": {
+      "canada": 179,
+      "africa": 282,
+      "asia": 350,
+      "europe": 412
+    },
+    "lang": "fr-CA",
+    "width": 320,
+    "scrollWidth": 320,
+    "sections": 15,
+    "brokenImages": [],
+    "hiddenSections": 0,
+    "badAnchors": [],
+    "overflows": [
+      "brand-marquee-track",
+      "brand-marquee-group",
+      "brand-marquee-item brand-marquee-cisco",
+      "",
+      "brand-marquee-item brand-marquee-intel",
+      "",
+      "brand-marquee-item brand-marquee-microsoft",
+      "",
+      "brand-marquee-item brand-marquee-acer",
+      ""
+    ],
+    "errors": [],
+    "english": {
+      "lang": "en-CA",
+      "title": "Ouben Express Inc. | International Computer Wholesaler & Exporter",
+      "description": "Canadian computer wholesaler and exporter purchasing, selling and distributing computers in bulk, including refurbished and pre-owned business laptops, for markets in Africa, Asia and Europe.",
+      "overflow": false
+    },
+    "mailtoValid": true
+  },
+  {
+    "rootRedirect": "http://127.0.0.1:3000/fr/"
+  }
+]

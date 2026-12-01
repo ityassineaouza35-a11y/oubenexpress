@@ -1,0 +1,32 @@
+{
+  "name": "ouben-express",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "check:encoding": "node scripts/check-encoding.mjs",
+    "prebuild": "npm run check:encoding",
+    "precheck": "npm run check:encoding",
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build",
+    "start": "node scripts/preview.mjs",
+    "check": "tsc --noEmit",
+    "preview": "node scripts/preview.mjs",
+    "qa": "node scripts/qa.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "^16.0.0",
+    "next-intl": "^4.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.0"
+  }
+}

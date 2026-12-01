@@ -1,0 +1,86 @@
+[
+  {
+    "name": "desktop",
+    "duration": "35s",
+    "iteration": "infinite",
+    "widths": [
+      1960,
+      1960
+    ],
+    "overflow": false,
+    "localImages": true,
+    "loaded": true,
+    "loopDelta": 0.055908203125,
+    "reduced": {
+      "animation": "none",
+      "duplicateHidden": "none",
+      "allWithinViewport": true,
+      "buttons": 0,
+      "overflow": false
+    },
+    "errors": []
+  },
+  {
+    "name": "tablet",
+    "duration": "35s",
+    "iteration": "infinite",
+    "widths": [
+      1800,
+      1800.0001220703125
+    ],
+    "overflow": false,
+    "localImages": true,
+    "loaded": true,
+    "loopDelta": 0.0513916015625,
+    "reduced": {
+      "animation": "none",
+      "duplicateHidden": "none",
+      "allWithinViewport": true,
+      "buttons": 0,
+      "overflow": false
+    },
+    "errors": []
+  },
+  {
+    "name": "mobile",
+    "duration": "35s",
+    "iteration": "infinite",
+    "widths": [
+      1480,
+      1479.9998779296875
+    ],
+    "overflow": false,
+    "localImages": true,
+    "loaded": true,
+    "loopDelta": 0.042236328125,
+    "reduced": {
+      "animation": "none",
+      "duplicateHidden": "none",
+      "allWithinViewport": true,
+      "buttons": 0,
+      "overflow": false
+    },
+    "errors": []
+  },
+  {
+    "name": "small-mobile",
+    "duration": "35s",
+    "iteration": "infinite",
+    "widths": [
+      1480,
+      1480.0001220703125
+    ],
+    "overflow": false,
+    "localImages": true,
+    "loaded": true,
+    "loopDelta": 0.042236328125,
+    "reduced": {
+      "animation": "none",
+      "duplicateHidden": "none",
+      "allWithinViewport": true,
+      "buttons": 0,
+      "overflow": false
+    },
+    "errors": []
+  }
+]

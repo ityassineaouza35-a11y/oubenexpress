@@ -1,0 +1,493 @@
+{
+  "scope": "Only six image paths and the third image fit changed; layout, dimensions, typography, overlays, hover effects, all text and remaining markup are preserved.",
+  "layouts": [
+    {
+      "width": 1440,
+      "locale": "fr",
+      "overflow": false,
+      "cards": [
+        {
+          "width": 414.65625,
+          "height": 320,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "21.6px",
+          "body": "16px"
+        },
+        {
+          "width": 414.671875,
+          "height": 320,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "21.6px",
+          "body": "16px"
+        },
+        {
+          "width": 414.65625,
+          "height": 320,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "21.6px",
+          "body": "16px"
+        },
+        {
+          "width": 414.65625,
+          "height": 320,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "21.6px",
+          "body": "16px"
+        },
+        {
+          "width": 414.671875,
+          "height": 320,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "21.6px",
+          "body": "16px"
+        },
+        {
+          "width": 414.65625,
+          "height": 320,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "21.6px",
+          "body": "16px"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "locale": "en",
+      "overflow": false,
+      "cards": [
+        {
+          "width": 414.65625,
+          "height": 320,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "21.6px",
+          "body": "16px"
+        },
+        {
+          "width": 414.671875,
+          "height": 320,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "21.6px",
+          "body": "16px"
+        },
+        {
+          "width": 414.65625,
+          "height": 320,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "21.6px",
+          "body": "16px"
+        },
+        {
+          "width": 414.65625,
+          "height": 320,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "21.6px",
+          "body": "16px"
+        },
+        {
+          "width": 414.671875,
+          "height": 320,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "21.6px",
+          "body": "16px"
+        },
+        {
+          "width": 414.65625,
+          "height": 320,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "21.6px",
+          "body": "16px"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "locale": "fr",
+      "overflow": false,
+      "cards": [
+        {
+          "width": 351,
+          "height": 310,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "19.52px",
+          "body": "16px"
+        },
+        {
+          "width": 351,
+          "height": 310,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "19.52px",
+          "body": "16px"
+        },
+        {
+          "width": 351,
+          "height": 310,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "19.52px",
+          "body": "16px"
+        },
+        {
+          "width": 351,
+          "height": 310,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "19.52px",
+          "body": "16px"
+        },
+        {
+          "width": 351,
+          "height": 310,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "19.52px",
+          "body": "16px"
+        },
+        {
+          "width": 351,
+          "height": 310,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "19.52px",
+          "body": "16px"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "locale": "en",
+      "overflow": false,
+      "cards": [
+        {
+          "width": 351,
+          "height": 310,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "19.52px",
+          "body": "16px"
+        },
+        {
+          "width": 351,
+          "height": 310,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "19.52px",
+          "body": "16px"
+        },
+        {
+          "width": 351,
+          "height": 310,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "19.52px",
+          "body": "16px"
+        },
+        {
+          "width": 351,
+          "height": 310,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "19.52px",
+          "body": "16px"
+        },
+        {
+          "width": 351,
+          "height": 310,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "19.52px",
+          "body": "16px"
+        },
+        {
+          "width": 351,
+          "height": 310,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "19.52px",
+          "body": "16px"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "locale": "fr",
+      "overflow": false,
+      "cards": [
+        {
+          "width": 350,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 350,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 350,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 350,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 350,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 350,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "locale": "en",
+      "overflow": false,
+      "cards": [
+        {
+          "width": 350,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 350,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 350,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 350,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 350,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 350,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "locale": "fr",
+      "overflow": false,
+      "cards": [
+        {
+          "width": 280,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 280,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 280,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 280,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 280,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 280,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "locale": "en",
+      "overflow": false,
+      "cards": [
+        {
+          "width": 280,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 280,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 280,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 280,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 280,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        },
+        {
+          "width": 280,
+          "height": 300,
+          "loaded": true,
+          "fit": "cover",
+          "overlay": "linear-gradient(rgba(16, 42, 67, 0.063) 5%, rgba(7, 30, 50, 0.667) 60%, rgba(6, 26, 43, 0.92) 96%)",
+          "heading": "23.2px",
+          "body": "16px"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "locale": "fr",
+    "route": "home",
+    "charset": "UTF-8",
+    "status": "passed"
+  },
+  {
+    "locale": "fr",
+    "route": "inventory/",
+    "charset": "UTF-8",
+    "status": "passed"
+  },
+  {
+    "locale": "fr",
+    "route": "faq/",
+    "charset": "UTF-8",
+    "status": "passed"
+  },
+  {
+    "locale": "fr",
+    "route": "products/desktops/",
+    "charset": "UTF-8",
+    "status": "passed"
+  },
+  {
+    "locale": "en",
+    "route": "home",
+    "charset": "UTF-8",
+    "status": "passed"
+  },
+  {
+    "locale": "en",
+    "route": "inventory/",
+    "charset": "UTF-8",
+    "status": "passed"
+  },
+  {
+    "locale": "en",
+    "route": "faq/",
+    "charset": "UTF-8",
+    "status": "passed"
+  },
+  {
+    "locale": "en",
+    "route": "products/desktops/",
+    "charset": "UTF-8",
+    "status": "passed"
+  }
+]

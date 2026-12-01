@@ -1,0 +1,102 @@
+[
+  {
+    "name": "dell",
+    "file": "dell.svg",
+    "title": "Dell logo 2016.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dell_logo_2016.svg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/18/Dell_logo_2016.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseDetails": "pd",
+    "author": "Brand Union Studio (NY)<sup id=\"cite_ref-1\" class=\"reference\"><a href=\"#cite_note-1\"><span class=\"cite-bracket\">[</span>1<span class=\"cite-bracket\">]</span></a></sup>"
+  },
+  {
+    "name": "hp",
+    "file": "hp.svg",
+    "title": "HP logo 2012.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:HP_logo_2012.svg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/ad/HP_logo_2012.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseDetails": "pd",
+    "author": "HP Inc."
+  },
+  {
+    "name": "lenovo",
+    "file": "lenovo.svg",
+    "title": "Lenovo logo 2015.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lenovo_logo_2015.svg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_logo_2015.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseDetails": "pd",
+    "author": "Lenovo Group"
+  },
+  {
+    "name": "apple",
+    "file": "apple.svg",
+    "title": "Apple logo black.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseDetails": "pd",
+    "author": "<b>Original: </b> <a rel=\"nofollow\" class=\"external text\" href=\"https://robjanoff.com/\">Rob Janoff</a>"
+  },
+  {
+    "name": "cisco",
+    "file": "cisco.svg",
+    "title": "Cisco logo blue 2016.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cisco_logo_blue_2016.svg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/08/Cisco_logo_blue_2016.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseDetails": "pd",
+    "author": "Cisco"
+  },
+  {
+    "name": "intel",
+    "file": "intel.svg",
+    "title": "Intel logo (2020, dark blue).svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Intel_logo_(2020,_dark_blue).svg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Intel_logo_%282020%2C_dark_blue%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseDetails": "pd",
+    "author": "<a href=\"https://en.wikipedia.org/wiki/Intel\" class=\"extiw\" title=\"w:Intel\">Intel</a>"
+  },
+  {
+    "name": "microsoft",
+    "file": "microsoft.svg",
+    "title": "Microsoft logo (2012).svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Microsoft_logo_(2012).svg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseDetails": "pd",
+    "author": "<a href=\"https://en.wikipedia.org/wiki/Microsoft\" class=\"extiw\" title=\"en:Microsoft\">Microsoft Corporation</a> — Jason Wells"
+  },
+  {
+    "name": "acer",
+    "file": "acer.svg",
+    "title": "Acer 2011.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Acer_2011.svg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/00/Acer_2011.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseDetails": "pd",
+    "author": "Acer, Inc."
+  },
+  {
+    "name": "asus",
+    "file": "asus.svg",
+    "title": "ASUS Logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:ASUS_Logo.svg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/2e/ASUS_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseDetails": "pd",
+    "author": "The original uploader was <a href=\"https://en.wikipedia.org/wiki/User:Keyser_S%C3%B6ze\" class=\"extiw\" title=\"wikipedia:User:Keyser Söze\">Keyser Söze</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>."
+  },
+  {
+    "name": "samsung",
+    "file": "samsung.svg",
+    "title": "Samsung wordmark.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Samsung_wordmark.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "licenseDetails": "pd",
+    "author": "Samsung"
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "scope": "Only About markup, About copy and scoped styles changed; other homepage content and navigation preserved.",
+  "layouts": [
+    {
+      "width": 1440,
+      "locale": "fr",
+      "imageLoaded": true,
+      "localImage": "/images/about-montreal.jpg",
+      "sideBySide": true,
+      "stacked": false,
+      "white": "rgb(255, 255, 255)",
+      "overflow": false,
+      "clipped": false,
+      "height": 648
+    },
+    {
+      "width": 1440,
+      "locale": "en",
+      "imageLoaded": true,
+      "localImage": "/images/about-montreal.jpg",
+      "sideBySide": true,
+      "stacked": false,
+      "white": "rgb(255, 255, 255)",
+      "overflow": false,
+      "clipped": false,
+      "height": 648
+    },
+    {
+      "width": 1024,
+      "locale": "fr",
+      "imageLoaded": true,
+      "localImage": "/images/about-montreal.jpg",
+      "sideBySide": true,
+      "stacked": false,
+      "white": "rgb(255, 255, 255)",
+      "overflow": false,
+      "clipped": false,
+      "height": 648
+    },
+    {
+      "width": 1024,
+      "locale": "en",
+      "imageLoaded": true,
+      "localImage": "/images/about-montreal.jpg",
+      "sideBySide": true,
+      "stacked": false,
+      "white": "rgb(255, 255, 255)",
+      "overflow": false,
+      "clipped": false,
+      "height": 648
+    },
+    {
+      "width": 768,
+      "locale": "fr",
+      "imageLoaded": true,
+      "localImage": "/images/about-montreal.jpg",
+      "sideBySide": false,
+      "stacked": true,
+      "white": "rgb(255, 255, 255)",
+      "overflow": false,
+      "clipped": false,
+      "height": 947.9375
+    },
+    {
+      "width": 768,
+      "locale": "en",
+      "imageLoaded": true,
+      "localImage": "/images/about-montreal.jpg",
+      "sideBySide": false,
+      "stacked": true,
+      "white": "rgb(255, 255, 255)",
+      "overflow": false,
+      "clipped": false,
+      "height": 918.34375
+    },
+    {
+      "width": 390,
+      "locale": "fr",
+      "imageLoaded": true,
+      "localImage": "/images/about-montreal.jpg",
+      "sideBySide": false,
+      "stacked": true,
+      "white": "rgb(255, 255, 255)",
+      "overflow": false,
+      "clipped": false,
+      "height": 806.84375
+    },
+    {
+      "width": 390,
+      "locale": "en",
+      "imageLoaded": true,
+      "localImage": "/images/about-montreal.jpg",
+      "sideBySide": false,
+      "stacked": true,
+      "white": "rgb(255, 255, 255)",
+      "overflow": false,
+      "clipped": false,
+      "height": 778.046875
+    },
+    {
+      "width": 320,
+      "locale": "fr",
+      "imageLoaded": true,
+      "localImage": "/images/about-montreal.jpg",
+      "sideBySide": false,
+      "stacked": true,
+      "white": "rgb(255, 255, 255)",
+      "overflow": false,
+      "clipped": false,
+      "height": 840.734375
+    },
+    {
+      "width": 320,
+      "locale": "en",
+      "imageLoaded": true,
+      "localImage": "/images/about-montreal.jpg",
+      "sideBySide": false,
+      "stacked": true,
+      "white": "rgb(255, 255, 255)",
+      "overflow": false,
+      "clipped": false,
+      "height": 783.140625
+    }
+  ]
+}
